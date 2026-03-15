@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Varvara Store — Handmade crochet goods</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">Varvara Store</a>
+    <nav class="nav">
+      <a href="index.html#shop">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="https://instagram.com" class="icon-link" aria-label="Instagram" target="_blank" rel="noopener">
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+      </a>
+      <a href="https://facebook.com" class="icon-link" aria-label="Facebook" target="_blank" rel="noopener">
+        <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+      </a>
+      <button type="button" class="cart-trigger" id="cart-trigger" aria-label="Open cart">
+        <span class="cart-icon">🛒</span>
+        <span class="cart-count" id="cart-count" data-count="0">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title">Handmade crochet goods</h1>
+        <p class="hero-subtitle">made with love on Long Island</p>
+        <p class="hero-categories">Amigurumi • Bags • Pillows • Blankets</p>
+        <div class="hero-buttons">
+          <a href="#shop" class="btn btn-primary">Shop Now</a>
+          <a href="#custom" class="btn btn-secondary">Custom Order</a>
+        </div>
+      </div>
+      <div class="hero-image" role="img" aria-label="Crochet items"></div>
+    </section>
+
+    <section class="categories" id="categories">
+      <div class="category-card">
+        <div class="category-image" style="background-image: url('https://images.unsplash.com/photo-1587654780291-39c9594dc99f?w=600&q=80');"></div>
+        <h3 class="category-title">Amigurumi</h3>
+        <a href="#shop" class="category-link" data-filter="amigurumi">Amigurumi &gt;</a>
+      </div>
+      <div class="category-card">
+        <div class="category-image" style="background-image: url('https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600&q=80');"></div>
+        <h3 class="category-title">Bags</h3>
+        <a href="#shop" class="category-link" data-filter="bags">Bags &gt;</a>
+      </div>
+      <div class="category-card">
+        <div class="category-image" style="background-image: url('https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?w=600&q=80');"></div>
+        <h3 class="category-title">Pillows</h3>
+        <a href="#shop" class="category-link" data-filter="pillows">Pillows &gt;</a>
+      </div>
+      <div class="category-card">
+        <div class="category-image" style="background-image: url('https://images.unsplash.com/photo-1631889993959-41b4e9c6e5c5?w=600&q=80');"></div>
+        <h3 class="category-title">Blankets</h3>
+        <a href="#shop" class="category-link" data-filter="blankets">Blankets &gt;</a>
+      </div>
+    </section>
+
+    <section class="featured" id="shop">
+      <h2 class="section-title">Featured Products</h2>
+      <div class="shop-filters" id="shop-filters">
+        <button type="button" class="shop-filter shop-filter-active" data-filter="all">All</button>
+        <button type="button" class="shop-filter" data-filter="amigurumi">Amigurumi</button>
+        <button type="button" class="shop-filter" data-filter="bags">Bags</button>
+        <button type="button" class="shop-filter" data-filter="pillows">Pillows</button>
+        <button type="button" class="shop-filter" data-filter="blankets">Blankets</button>
+      </div>
+      <div class="products" id="products">
+        <!-- Injected by JS -->
+      </div>
+    </section>
+
+    <section class="ethos-custom">
+      <div class="ethos-block">
+        <p class="ethos-text">Each piece is handmade with care and intention, designed to bring warmth, comfort and personality into your space.</p>
+      </div>
+      <div class="custom-block" id="custom">
+        <h3 class="custom-title">Want something custom?</h3>
+        <p class="custom-desc">We create unique crochet pieces just for you</p>
+        <button type="button" class="btn btn-primary" id="custom-order-btn">Request Custom Order</button>
+      </div>
+    </section>
+
+    <section class="instagram">
+      <p class="instagram-handle">@varvarastore</p>
+      <div class="instagram-grid">
+        <div class="instagram-cell" style="background-image: url('https://images.unsplash.com/photo-1587654780291-39c9594dc99f?w=400&q=80');"></div>
+        <div class="instagram-cell" style="background-image: url('https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&q=80');"></div>
+        <div class="instagram-cell" style="background-image: url('https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?w=400&q=80');"></div>
+        <div class="instagram-cell" style="background-image: url('https://images.unsplash.com/photo-1631889993959-41b4e9c6e5c5?w=400&q=80');"></div>
+        <div class="instagram-cell" style="background-image: url('https://images.unsplash.com/photo-1610701596007-11502861dcfa?w=400&q=80');"></div>
+        <div class="instagram-cell" style="background-image: url('https://images.unsplash.com/photo-1576871337632-b9aef4c17ab9?w=400&q=80');"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-newsletter">
+        <label for="footer-email" class="visually-hidden">Email</label>
+        <input type="email" id="footer-email" class="footer-email-input" placeholder="Email" />
+        <button type="button" class="btn btn-primary" id="subscribe-btn">Subscribe</button>
+      </div>
+      <div class="footer-social">
+        <a href="https://instagram.com" class="icon-link" aria-label="Instagram" target="_blank" rel="noopener">
+          <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        </a>
+        <a href="https://facebook.com" class="icon-link" aria-label="Facebook" target="_blank" rel="noopener">
+          <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a href="https://twitter.com" class="icon-link" aria-label="Twitter" target="_blank" rel="noopener">
+          <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="cart-drawer" id="cart-drawer" aria-hidden="true">
+    <div class="cart-header">
+      <h2>Your cart</h2>
+      <button type="button" class="cart-close" id="cart-close" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-footer">
+      <p class="cart-total">Total: <strong id="cart-total">$0</strong></p>
+      <button type="button" class="btn btn-primary btn-checkout" id="checkout-btn">Checkout</button>
+    </div>
+  </aside>
+  <div class="cart-overlay" id="cart-overlay" aria-hidden="true"></div>
+
+  <script src="store.js"></script>
+</body>
+</html>

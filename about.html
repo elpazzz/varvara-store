@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About · Varvara Store</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    .page-shell { max-width: 900px; margin: 3rem auto 4rem; padding: 0 1.5rem; }
+    .page-hero-title { font-family: var(--font-serif); font-size: 2rem; margin-bottom: 0.5rem; }
+    .page-hero-sub { color: var(--text-muted); margin-bottom: 2rem; }
+    .page-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 2.5rem; align-items: flex-start; }
+    .page-card { background: var(--bg-card); border-radius: var(--radius); border: 1px solid var(--border); padding: 1.75rem; box-shadow: var(--shadow); }
+    .page-card h2 { font-size: 1.1rem; margin-top: 0; margin-bottom: 0.75rem; }
+    .page-card p { margin: 0 0 0.75rem; color: var(--text-muted); }
+    .page-facts { list-style: none; padding: 0; margin: 0; }
+    .page-facts li { margin-bottom: 0.5rem; color: var(--text-muted); }
+    .page-facts strong { color: var(--text); }
+    @media (max-width: 800px) {
+      .page-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">Varvara Store</a>
+    <nav class="nav">
+      <a href="index.html#shop">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <header>
+      <h1 class="page-hero-title">About Varvara Store</h1>
+      <p class="page-hero-sub">Handmade crochet pieces created in small batches with a lot of care.</p>
+    </header>
+
+    <section class="page-grid">
+      <article class="page-card">
+        <h2>Our story</h2>
+        <p>Varvara Store started as a tiny hobby corner: a few bunnies, some pillows, and a love for soft yarns and muted colors. Over time it grew into a small studio focused on pieces that feel gentle, cozy and a little bit nostalgic.</p>
+        <p>Every toy, bag and pillow is made by hand, one by one. That means small variations, tiny details and a personality you can’t get from factory-made items.</p>
+
+        <h2>Materials & care</h2>
+        <p>We mostly work with cotton and wool blends that are soft to the touch and comfortable for everyday use. Whenever possible we choose OEKO‑TEX or similar certified yarns.</p>
+        <p>Most pieces can be spot cleaned with a gentle soap and cool water. For toys with safety eyes or delicate embroidery, we recommend hand wash only.</p>
+      </article>
+
+      <aside class="page-card">
+        <h2>What you can expect</h2>
+        <ul class="page-facts">
+          <li><strong>Small batches</strong> – we keep inventory limited so quality stays high.</li>
+          <li><strong>Made to order</strong> – some items are made especially for you when you purchase.</li>
+          <li><strong>Soft, muted palette</strong> – colors that fit into most homes and nursery spaces.</li>
+          <li><strong>Custom requests</strong> – for special colors or sets, use the form on the Contact page.</li>
+        </ul>
+      </aside>
+    </section>
+  </main>
+</body>
+</html>
+

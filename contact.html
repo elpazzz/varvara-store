@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact · Varvara Store</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    .contact-page { max-width: 900px; margin: 3rem auto 4rem; padding: 0 1.5rem; display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 2.5rem; }
+    .contact-hero { grid-column: 1 / -1; margin-bottom: 0.5rem; }
+    .contact-hero h1 { font-family: var(--font-serif); font-size: 2rem; margin-bottom: 0.5rem; }
+    .contact-hero p { color: var(--text-muted); margin: 0 0 1.5rem; }
+    .contact-card { background: var(--bg-card); border-radius: var(--radius); border: 1px solid var(--border); padding: 1.75rem; box-shadow: var(--shadow); }
+    .contact-card h2 { font-size: 1.1rem; margin-top: 0; margin-bottom: 0.75rem; }
+    .contact-form { display: flex; flex-direction: column; gap: 0.75rem; }
+    .contact-form label { font-size: 0.9rem; color: var(--text-muted); }
+    .contact-form input, .contact-form textarea { width: 100%; padding: 0.6rem 0.85rem; border-radius: var(--radius); border: 1px solid var(--border); font-family: inherit; font-size: 0.95rem; }
+    .contact-form textarea { min-height: 140px; resize: vertical; }
+    .contact-meta p { margin: 0 0 0.5rem; color: var(--text-muted); }
+    .contact-meta a { color: var(--accent); text-decoration: none; }
+    .contact-meta a:hover { text-decoration: underline; }
+    @media (max-width: 800px) { .contact-page { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">Varvara Store</a>
+    <nav class="nav">
+      <a href="index.html#shop">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="contact-page">
+    <header class="contact-hero">
+      <h1>Contact</h1>
+      <p>If you have a question about a piece, need help with an order or want something custom, send a message here.</p>
+    </header>
+
+    <section class="contact-card">
+      <h2>Send a message</h2>
+      <!-- This form is front‑end only; hook it up to email/service later -->
+      <form class="contact-form" onsubmit="event.preventDefault(); alert('Спасибо! В продакшене здесь можно подключить отправку письма или форму (например, Formspree, Resend, etc.).');">
+        <div>
+          <label for="contact-name">Name</label>
+          <input id="contact-name" type="text" required />
+        </div>
+        <div>
+          <label for="contact-email">Email</label>
+          <input id="contact-email" type="email" required />
+        </div>
+        <div>
+          <label for="contact-message">Message</label>
+          <textarea id="contact-message" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send</button>
+      </form>
+    </section>
+
+    <aside class="contact-card contact-meta">
+      <h2>Other ways to reach us</h2>
+      <p>Email: <a href="mailto:kos.elpaz@gmail.com">youremail@example.com</a></p>
+      <p>Instagram: <a href="https://instagram.com" target="_blank" rel="noopener">@varvarastore</a></p>
+      <p>We usually answer within 1–2 business days.</p>
+    </aside>
+  </main>
+</body>
+</html>
+

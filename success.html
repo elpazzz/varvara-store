@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thank you — Varvara Store</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Source+Sans+3:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    .success-page { max-width: 520px; margin: 4rem auto; padding: 0 1.5rem; text-align: center; }
+    .success-page h1 { font-family: var(--font-serif); font-size: 1.75rem; margin-bottom: 0.5rem; }
+    .success-page p { color: var(--text-muted); margin-bottom: 1.5rem; }
+    .success-order { text-align: left; background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.5rem; margin: 1.5rem 0; }
+    .success-order h2 { font-size: 1rem; margin: 0 0 0.75rem; }
+    .success-order ul { list-style: none; padding: 0; margin: 0; }
+    .success-order li { display: flex; justify-content: space-between; padding: 0.35rem 0; }
+    .success-order .total { font-weight: 600; margin-top: 0.5rem; padding-top: 0.5rem; border-top: 1px solid var(--border); }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo">Varvara Store</a>
+    <nav class="nav">
+      <a href="index.html#shop">Shop</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="success-page">
+    <h1>Thank you for your order</h1>
+    <p>We’ve received your payment. You’ll get a confirmation email shortly.</p>
+    <div id="order-details" class="success-order" style="display: none;">
+      <h2>Order summary</h2>
+      <ul id="order-items"></ul>
+      <p class="total" id="order-total"></p>
+    </div>
+    <a href="index.html" class="btn btn-primary">Back to shop</a>
+  </main>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var sessionId = params.get('session_id');
+      if (!sessionId) return;
+
+      var API_BASE = window.API_BASE || '';
+      if (!API_BASE && window.location.port) API_BASE = window.location.origin;
+
+      localStorage.removeItem('varvara_store_cart');
+
+      fetch(API_BASE + '/api/orders/session/' + encodeURIComponent(sessionId))
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (order) {
+          if (!order) return;
+          var details = document.getElementById('order-details');
+          var itemsEl = document.getElementById('order-items');
+          var totalEl = document.getElementById('order-total');
+          if (!details || !itemsEl || !totalEl) return;
+          var items = order.items || [];
+          items.forEach(function (item) {
+            var li = document.createElement('li');
+            li.textContent = item.productName + ' × ' + item.quantity + ' — $' + (item.priceCents * item.quantity / 100).toFixed(2);
+            itemsEl.appendChild(li);
+          });
+          totalEl.textContent = 'Total: $' + (order.amountCents / 100).toFixed(2);
+          details.style.display = 'block';
+        })
+        .catch(function () {});
+    })();
+  </script>
+</body>
+</html>
